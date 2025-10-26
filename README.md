@@ -2,7 +2,7 @@
 
 A Visual Studio Code extension to manage dependencies for 4D projects.
 
-![4D Dependencies Manager screenshot](./Screenshot.png)
+![4D Dependencies Manager screenshot](https://github.com/e-marchand/4d-dependencies-manager/blob/main/Screenshot.png?raw=true)
 
 ## Features
 
