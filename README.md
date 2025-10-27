@@ -4,6 +4,12 @@ A Visual Studio Code extension to manage dependencies for 4D projects.
 
 ![4D Dependencies Manager screenshot](https://github.com/e-marchand/4d-dependencies-manager/blob/main/Screenshot.png?raw=true)
 
+## Install
+
+Download [release](https://github.com/mesopelagique/4d-dependencies-manager/releases) then
+
+> code --install-extension 4d-dependencies-manager-x.y.z.vsix
+
 ## Features
 
 This extension provides a comprehensive view for 4D project dependencies:
@@ -14,6 +20,7 @@ This extension provides a comprehensive view for 4D project dependencies:
   - **Show in Finder**: Opens the dependency folder in macOS Finder
   - **Open in VS Code**: Opens the dependency in a new VS Code window
   - **Add to Workspace**: Adds the dependency to your current workspace (if not already present)
+  - **Open on GitHub**: Open GitHub URL in browser if any
 
 ## How It Works
 
